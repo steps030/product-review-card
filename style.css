@@ -1,0 +1,148 @@
+/* Basic Styles */
+:root {
+  /** Colors **/
+
+  /*** Primary ***/
+  --color-primary: hsl(158, 36%, 37%);
+  --color-secondary: hsl(158, 42%, 18%);
+
+  /*** Neutral ***/
+  --color-heading: hsl(212, 21%, 14%);
+  --color-text: hsl(228, 12%, 48%);
+  --color-body-background: hsl(30, 38%, 92%);
+  --color-card-background: hsl(0, 0%, 100%);
+
+  /** Typography **/
+
+  /*** Body ***/
+  --font-size-paragraph: 1.4rem;
+
+  /*** Font ***/
+  --font-family-primary: 'Montserrat', sans-serif;
+  --font-family-secondary: 'Fraunces', sans-serif;
+  --font-weight-500: 500;
+  --font-weight-700: 700;
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 62.5%;
+}
+
+body {
+  font-family: var(--font-family-primary);
+  background-color: var(--color-body-background);
+}
+
+@media (min-width: 768px) {
+  body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+}
+
+.card {
+  max-width: 35rem;
+  margin: 8rem auto;
+  overflow: hidden;
+  border-radius: 0.8rem;
+}
+
+/* Desktop */
+@media (min-width: 768px) {
+  .card {
+    display: flex;
+    max-width: 60rem;
+  }
+}
+
+.card-image {
+  width: 100%;
+  height: 100%;
+}
+
+/* Desktop */
+@media (min-width: 768px) {
+  .card-picture {
+    width: 50%;
+  }
+}
+
+.description {
+  background-color: var(--color-card-background);
+  padding: 3.2rem;
+}
+
+@media (min-width: 768px) {
+  .description {
+    width: 50%;
+  }
+}
+.card-category {
+  color: var(--color-text);
+  text-transform: uppercase;
+  font-size: 1.2rem;
+  letter-spacing: 0.5rem;
+  margin-bottom: 2.4rem;
+  display: inline-block;
+}
+
+.card-headline {
+  font-family: var(--font-family-secondary);
+  font-size: 3.2rem;
+  font-weight: var(--font-weight-700);
+  color: var(--color-heading);
+  margin-bottom: 2.4rem;
+}
+
+.card-description {
+  font-size: var(--font-size-paragraph);
+  color: var(--color-text);
+  margin-bottom: 2.4rem;
+  line-height: 160%;
+}
+
+.card-price {
+  display: flex;
+  align-items: center;
+  gap: 1.6rem;
+  margin-bottom: 2.4rem;
+}
+
+.card-discount {
+  font-family: var(--font-family-secondary);
+  font-size: 3.2rem;
+  font-weight: var(--font-weight-700);
+  color: var(--color-primary);
+}
+.card-uvp {
+  font-size: 1.3rem;
+  color: var(--color-text);
+}
+
+.card-btn {
+  width: 100%;
+  border: none;
+  background-color: var(--color-primary);
+  color: var(--color-card-background);
+  font-weight: var(--font-weight-500);
+  font-family: var(--font-family-primary);
+  padding: 1.6rem 3.2rem;
+  display: flex;
+  gap: 0.8rem;
+  justify-content: center;
+  font-size: var(--font-size-paragraph);
+  border-radius: 0.8rem;
+}
+
+.card-btn:hover {
+  cursor: pointer;
+  background-color: var(--color-secondary);
+}
